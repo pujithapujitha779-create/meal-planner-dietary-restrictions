@@ -1,0 +1,43 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Meal Analysis Result</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Analysis Result</h1>
+    <div class="image-row">
+      <div>
+        <h3>Uploaded Image</h3>
+        <img src="/static/uploads/{{ filename }}" alt="uploaded" style="max-width:300px;">
+      </div>
+      <div>
+        <h3>Detected</h3>
+        <p><strong>{{ nutrition.name }}</strong></p>
+        <ul>
+          <li>Calories: {{ nutrition.calories }} kcal</li>
+          <li>Carbs: {{ nutrition.carbs }} g</li>
+          <li>Protein: {{ nutrition.protein }} g</li>
+          <li>Fat: {{ nutrition.fat }} g</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Verdict: {{ verdict }} (Score: {{ score }}/5)</h3>
+    <h4>Suggestions:</h4>
+    <ul>
+      {% for s in suggestions %}
+        <li>{{ s }}</li>
+      {% endfor %}
+    </ul>
+
+    <h4>Your profile</h4>
+    <p>Diet: {{ user.diet_type or '—' }} | Allergies: {{ user.allergies or '—' }} | Calorie target: {{ user.calorie_target or '—' }}</p>
+
+    <a href="{{ url_for('index') }}">Analyze another meal</a>
+  </div>
+</body>
+</html>

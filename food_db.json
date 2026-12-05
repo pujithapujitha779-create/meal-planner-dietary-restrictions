@@ -1,0 +1,74 @@
+{
+  "chicken_biryani": {
+    "name": "Chicken Biryani",
+    "nutrition": {
+      "calories": 650,
+      "carbs": 70,
+      "protein": 30,
+      "fat": 28
+    },
+    "ingredients": [
+      "chicken",
+      "rice",
+      "spices",
+      "ghee"
+    ]
+  },
+  "grilled_chicken": {
+    "name": "Grilled Chicken with Veggies",
+    "nutrition": {
+      "calories": 350,
+      "carbs": 15,
+      "protein": 40,
+      "fat": 12
+    },
+    "ingredients": [
+      "chicken",
+      "pepper",
+      "salt",
+      "vegetables"
+    ]
+  },
+  "mixed_salad": {
+    "name": "Mixed Salad",
+    "nutrition": {
+      "calories": 120,
+      "carbs": 10,
+      "protein": 3,
+      "fat": 8
+    },
+    "ingredients": [
+      "lettuce",
+      "tomato",
+      "cucumber",
+      "olive oil"
+    ]
+  },
+  "white_rice": {
+    "name": "White Rice",
+    "nutrition": {
+      "calories": 200,
+      "carbs": 45,
+      "protein": 4,
+      "fat": 0.5
+    },
+    "ingredients": [
+      "rice"
+    ]
+  },
+  "pancakes": {
+    "name": "Pancakes (butter & syrup)",
+    "nutrition": {
+      "calories": 520,
+      "carbs": 75,
+      "protein": 8,
+      "fat": 18
+    },
+    "ingredients": [
+      "flour",
+      "milk",
+      "butter",
+      "syrup"
+    ]
+  }
+}

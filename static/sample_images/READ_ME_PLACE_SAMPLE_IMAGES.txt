@@ -1,0 +1,1 @@
+Place sample food images here. Filenames containing keys like 'chicken_biryani', 'mixed_salad', 'white_rice', 'pancakes' will match the sample food_db.\n\nExample filename: chicken_biryani_1.jpg\n\nReplace these with photos taken from your phone for testing.
